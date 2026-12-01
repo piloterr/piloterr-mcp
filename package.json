@@ -6,7 +6,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "piloterr-mcp": "./dist/stdio.js"
+    "piloterr-mcp": "dist/stdio.js"
   },
   "exports": {
     ".": {

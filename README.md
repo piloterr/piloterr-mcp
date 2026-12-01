@@ -1,5 +1,7 @@
 # Piloterr MCP Server
 
+[![piloterr/piloterr-mcp MCP server](https://glama.ai/mcp/servers/piloterr/piloterr-mcp/badges/score.svg)](https://glama.ai/mcp/servers/piloterr/piloterr-mcp)
+
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [Piloterr](https://www.piloterr.com) web scraping API.
 
 Scrape 300+ websites (Amazon, LinkedIn, Google, Zillow, Crunchbase…) as structured JSON with one API.

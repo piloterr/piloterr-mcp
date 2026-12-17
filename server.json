@@ -3,7 +3,7 @@
   "name": "com.piloterr/mcp",
   "title": "Piloterr",
   "description": "Scrape 300+ websites (Amazon, LinkedIn, Google, Zillow, Crunchbase…) as structured JSON with one AP…",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "websiteUrl": "https://www.piloterr.com",
   "repository": {
     "url": "https://github.com/piloterr/piloterr-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "@piloterr/mcp",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "environmentVariables": [
         {
           "name": "PILOTERR_API_KEY",

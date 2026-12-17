@@ -3,7 +3,7 @@
   "manifest_version": "0.4",
   "name": "piloterr-mcp",
   "display_name": "Piloterr",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Piloterr web scraping API for Claude.",
   "long_description": "Scrape 300+ websites (Amazon, LinkedIn, Google, Zillow, Crunchbase…) as structured JSON with one API.",
   "author": {
@@ -33,7 +33,7 @@
   "tools": [
     {
       "name": "search_endpoints",
-      "description": "Search the 391 Piloterr endpoints."
+      "description": "Search the 896 Piloterr endpoints."
     },
     {
       "name": "get_endpoint",

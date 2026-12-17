@@ -90,11 +90,11 @@ docker run -i --rm -e PILOTERR_API_KEY=YOUR_API_KEY piloterr-mcp
 
 ## Tools
 
-Piloterr has 391 endpoints, more than a client should load as separate tools. The server exposes a small catalog instead: the model searches it, reads an endpoint's parameters, then calls it.
+Piloterr has 896 endpoints, more than a client should load as separate tools. The server exposes a small catalog instead: the model searches it, reads an endpoint's parameters, then calls it.
 
 | Tool               | Description                                       |
 | ------------------ | ------------------------------------------------- |
-| `search_endpoints` | Search the 391 Piloterr endpoints.                |
+| `search_endpoints` | Search the 896 Piloterr endpoints.                |
 | `get_endpoint`     | Describe the parameters of one endpoint.          |
 | `call_endpoint`    | Call one Piloterr endpoint and return the result. |
 | `usage`            | Show API usage and remaining credits.             |

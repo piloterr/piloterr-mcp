@@ -1,6 +1,6 @@
 {
   "name": "@piloterr/mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Piloterr MCP server: Scrape 300+ websites (Amazon, LinkedIn, Google, Zillow, Crunchbase…) as structured JSON with one API.",
   "type": "module",
   "main": "./dist/index.js",
@@ -64,7 +64,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "@piloterr/sdk": "^0.1.0",
+    "@piloterr/sdk": "^0.2.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

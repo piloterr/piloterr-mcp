@@ -1,5 +1,7 @@
 # Piloterr MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-piloterr-piloterr-mcp-3ed1b72e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-piloterr-piloterr-mcp-3ed1b72e)
+
 [![piloterr/piloterr-mcp MCP server](https://glama.ai/mcp/servers/piloterr/piloterr-mcp/badges/score.svg)](https://glama.ai/mcp/servers/piloterr/piloterr-mcp)
 
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [Piloterr](https://www.piloterr.com) web scraping API.
